@@ -1,0 +1,871 @@
+
+/* =========================================
+   SOCIALFLOW - INSTAGRAM CRM INBOX
+   Instagram Purple / Pink / Orange Theme
+   ========================================= */
+
+.instagram-page {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #262626;
+  background: #fafafa;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.instagram-page *,
+.instagram-page *::before,
+.instagram-page *::after {
+  box-sizing: border-box;
+}
+
+/* Header */
+.instagram-topbar {
+  min-height: 76px;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #fff;
+  border-bottom: 1px solid #efefef;
+}
+
+.instagram-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.instagram-brand-icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.instagram-brand-icon svg {
+  width: 23px;
+  height: 23px;
+  max-width: 23px;
+  max-height: 23px;
+  display: block;
+}
+
+.instagram-brand h1 {
+  margin: 0;
+  color: #262626;
+  font-size: 19px;
+}
+
+.instagram-brand p {
+  margin: 4px 0 0;
+  color: #8e8e8e;
+  font-size: 11px;
+}
+
+.instagram-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.instagram-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #737373;
+  font-size: 11px;
+}
+
+.instagram-status-dot,
+.instagram-profile-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  display: inline-block;
+  border-radius: 50%;
+  background: #36a875;
+}
+
+/* Buttons */
+.instagram-button,
+.instagram-send-button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.instagram-button {
+  padding: 10px 14px;
+}
+
+.instagram-button:disabled,
+.instagram-send-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.instagram-button-primary,
+.instagram-button-lead,
+.instagram-send-button {
+  color: white;
+  background: linear-gradient(45deg, #d62976, #962fbf);
+  border-color: #c13584;
+}
+
+.instagram-button-primary:hover:not(:disabled),
+.instagram-button-lead:hover:not(:disabled),
+.instagram-send-button:hover:not(:disabled) {
+  background: linear-gradient(45deg, #b92365, #7b25a5);
+}
+
+.instagram-button-light {
+  color: #c13584;
+  background: white;
+  border-color: #dbdbdb;
+}
+
+.instagram-button-light:hover:not(:disabled) {
+  background: #fafafa;
+}
+
+/* Error */
+.instagram-error {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  background: #fff0f5;
+}
+
+/* Three-column workspace */
+.instagram-workspace {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(230px, 25%) minmax(0, 1fr) minmax(235px, 25%);
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Left conversation panel */
+.instagram-sidebar {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-right: 1px solid #efefef;
+  background: white;
+}
+
+.instagram-sidebar-heading {
+  padding: 18px 16px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.instagram-sidebar-heading h2 {
+  margin: 0;
+  color: #262626;
+  font-size: 15px;
+}
+
+.instagram-sidebar-heading p {
+  margin: 5px 0 0;
+  color: #8e8e8e;
+  font-size: 10px;
+}
+
+.instagram-count {
+  min-width: 27px;
+  padding: 5px 8px;
+  text-align: center;
+  border-radius: 20px;
+  color: #c13584;
+  background: #fce7f3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.instagram-search {
+  margin: 0 13px 12px;
+  padding: 9px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.instagram-search > span {
+  color: #8e8e8e;
+  font-size: 18px;
+}
+
+.instagram-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #262626;
+  font-size: 11px;
+}
+
+.instagram-search button {
+  border: 0;
+  background: transparent;
+  color: #8e8e8e;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.instagram-search:focus-within {
+  border-color: #c13584;
+  box-shadow: 0 0 0 3px #c1358418;
+}
+
+.instagram-filter-tabs {
+  padding: 0 13px 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.instagram-filter-tabs button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 7px;
+  background: white;
+  color: #737373;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.instagram-filter-tabs button.active {
+  color: #c13584;
+  border-color: #e8b5d0;
+  background: #fdf2f8;
+  font-weight: 700;
+}
+
+.instagram-filter-tabs button span {
+  margin-left: 4px;
+}
+
+.instagram-list-label {
+  padding: 9px 14px;
+  color: #8e8e8e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-top: 1px solid #efefef;
+}
+
+.instagram-conversation-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.instagram-conversation {
+  width: 100%;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid #f5f5f5;
+  background: white;
+  cursor: pointer;
+}
+
+.instagram-conversation:hover {
+  background: #fafafa;
+}
+
+.instagram-conversation.active {
+  background: #fdf2f8;
+  box-shadow: inset 3px 0 #c13584;
+}
+
+.instagram-avatar {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e8b5d0;
+  border-radius: 50%;
+  color: #c13584;
+  background: #fce7f3;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.instagram-conversation-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.instagram-conversation-top,
+.instagram-conversation-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.instagram-conversation-top strong {
+  overflow: hidden;
+  color: #262626;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.instagram-conversation-top time {
+  flex-shrink: 0;
+  color: #8e8e8e;
+  font-size: 9px;
+}
+
+.instagram-conversation-bottom {
+  margin-top: 6px;
+}
+
+.instagram-conversation-bottom > span:first-child {
+  overflow: hidden;
+  color: #737373;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.instagram-unread-badge {
+  min-width: 18px;
+  padding: 3px 5px;
+  border-radius: 20px;
+  color: white;
+  background: #c13584;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.instagram-sidebar-footer {
+  min-height: 38px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #8e8e8e;
+  border-top: 1px solid #efefef;
+  font-size: 9px;
+}
+
+.instagram-sidebar-footer > span:last-child {
+  margin-left: auto;
+}
+
+/* Center chat panel */
+.instagram-chat {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.instagram-chat-header {
+  min-height: 72px;
+  padding: 12px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #efefef;
+  background: white;
+}
+
+.instagram-chat-profile {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.instagram-avatar-large {
+  width: 42px;
+  height: 42px;
+}
+
+.instagram-chat-profile-info {
+  min-width: 0;
+}
+
+.instagram-chat-profile h3 {
+  margin: 0;
+  color: #262626;
+  font-size: 13px;
+}
+
+.instagram-chat-profile-info p {
+  margin: 5px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #737373;
+  font-size: 10px;
+}
+
+.instagram-customer-username {
+  display: block;
+  margin-top: 3px;
+  color: #c13584 !important;
+  font-size: 10px;
+}
+
+.instagram-chat-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.instagram-info {
+  color: #c13584;
+  font-size: 18px;
+}
+
+.refresh-icon {
+  margin-right: 5px;
+}
+
+.refresh-icon.spinning {
+  display: inline-block;
+  animation: instagram-spin 1s linear infinite;
+}
+
+@keyframes instagram-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Messages */
+.instagram-messages {
+  flex: 1;
+  min-height: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+.instagram-message-date {
+  margin: 0 auto 8px;
+  color: #8e8e8e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.instagram-message {
+  max-width: 75%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.instagram-message.incoming {
+  align-self: flex-start;
+}
+
+.instagram-message.outgoing {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.instagram-message-author {
+  color: #737373;
+  font-size: 9px;
+}
+
+.instagram-message-bubble {
+  padding: 11px 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px 12px 12px 3px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+
+.instagram-message-bubble p {
+  margin: 0;
+  color: #262626;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.instagram-message.outgoing .instagram-message-bubble {
+  border-color: #c13584;
+  border-radius: 12px 12px 3px 12px;
+  background: linear-gradient(45deg, #d62976, #962fbf);
+}
+
+.instagram-message.outgoing .instagram-message-bubble p {
+  color: white;
+}
+
+.instagram-message time {
+  color: #8e8e8e;
+  font-size: 9px;
+}
+
+.instagram-chat-loading {
+  margin: auto;
+  color: #737373;
+  font-size: 12px;
+}
+
+/* Reply composer */
+.instagram-reply {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border-top: 1px solid #efefef;
+  background: white;
+}
+
+.instagram-reply-box {
+  padding: 9px 11px;
+  border: 1px solid #dbdbdb;
+  border-radius: 9px;
+  background: #fafafa;
+}
+
+.instagram-reply-box:focus-within {
+  border-color: #c13584;
+  box-shadow: 0 0 0 3px #c1358418;
+}
+
+.instagram-reply-box textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 42px;
+  max-height: 120px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #262626;
+  font: inherit;
+  font-size: 12px;
+}
+
+.instagram-composer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.instagram-composer-footer > span {
+  color: #8e8e8e;
+  font-size: 9px;
+}
+
+.instagram-send-button {
+  width: 34px;
+  height: 32px;
+  font-size: 17px;
+}
+
+/* Right customer panel */
+.instagram-customer-panel {
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  border-left: 1px solid #efefef;
+  background: white;
+}
+
+.instagram-customer-panel-heading {
+  min-height: 72px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #efefef;
+}
+
+.instagram-customer-panel-heading h3 {
+  margin: 0;
+  color: #262626;
+  font-size: 13px;
+}
+
+.instagram-customer-panel-heading p {
+  margin: 5px 0 0;
+  color: #8e8e8e;
+  font-size: 10px;
+}
+
+.instagram-customer-panel-heading > span {
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: #c13584;
+  background: #fce7f3;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.instagram-customer-profile {
+  padding: 22px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-bottom: 1px solid #efefef;
+}
+
+.instagram-customer-avatar {
+  width: 58px;
+  height: 58px;
+  font-size: 19px;
+}
+
+.instagram-customer-profile h3 {
+  margin: 10px 0 0;
+  color: #262626;
+  font-size: 13px;
+}
+
+.instagram-customer-profile > p {
+  margin: 5px 0;
+  color: #8e8e8e;
+  font-size: 10px;
+}
+
+.instagram-customer-channel {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #737373;
+  font-size: 10px;
+}
+
+.instagram-customer-section-title {
+  padding: 16px 14px 8px;
+  color: #8e8e8e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.instagram-customer-detail {
+  padding: 10px 14px;
+  display: grid;
+  gap: 5px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.instagram-customer-detail span {
+  color: #8e8e8e;
+  font-size: 9px;
+}
+
+.instagram-customer-detail strong {
+  overflow-wrap: anywhere;
+  color: #262626;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.instagram-customer-note {
+  margin: 14px;
+  padding: 12px;
+  display: flex;
+  gap: 9px;
+  border: 1px solid #f5d0e5;
+  border-radius: 8px;
+  color: #c13584;
+  background: #fdf2f8;
+}
+
+.instagram-customer-note > span {
+  font-size: 15px;
+}
+
+.instagram-customer-note strong {
+  font-size: 10px;
+}
+
+.instagram-customer-note p {
+  margin: 5px 0 0;
+  color: #737373;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.instagram-create-lead-panel {
+  padding: 0 14px 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.instagram-button-lead {
+  width: 100%;
+  padding: 11px;
+}
+
+.instagram-create-lead-panel > span {
+  color: #8e8e8e;
+  text-align: center;
+  font-size: 9px;
+}
+
+.instagram-lead-feedback {
+  margin: 0;
+  font-size: 10px;
+}
+
+.instagram-lead-feedback.success { color: #23865c; }
+.instagram-lead-feedback.info { color: #9a6a00; }
+.instagram-lead-feedback.error { color: #c13584; }
+
+/* Empty states */
+.instagram-empty-sidebar,
+.instagram-empty-chat,
+.instagram-select-conversation,
+.instagram-customer-empty {
+  padding: 25px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #737373;
+}
+
+.instagram-empty-sidebar {
+  min-height: 170px;
+}
+
+.instagram-empty-chat,
+.instagram-select-conversation {
+  flex: 1;
+}
+
+.instagram-empty-sidebar strong,
+.instagram-empty-chat strong,
+.instagram-select-conversation h3 {
+  margin: 8px 0 0;
+  color: #262626;
+  font-size: 12px;
+}
+
+.instagram-empty-sidebar p,
+.instagram-empty-chat p,
+.instagram-select-conversation p {
+  max-width: 250px;
+  margin: 7px 0 0;
+  color: #8e8e8e;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.instagram-empty-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e8b5d0;
+  border-radius: 50%;
+  color: #c13584;
+  background: #fce7f3;
+  font-size: 19px;
+}
+
+/* Responsive */
+@media (min-width: 1400px) {
+  .instagram-workspace {
+    grid-template-columns: minmax(250px, 24%) minmax(0, 1fr) minmax(260px, 24%);
+  }
+}
+
+@media (max-width: 1100px) {
+  .instagram-workspace {
+    grid-template-columns: minmax(210px, 30%) minmax(0, 1fr);
+  }
+
+  .instagram-customer-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .instagram-page {
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+  }
+
+  .instagram-topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .instagram-topbar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .instagram-workspace {
+    min-height: 650px;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+  }
+
+  .instagram-sidebar {
+    min-height: 260px;
+    max-height: 300px;
+    border-right: 0;
+    border-bottom: 1px solid #efefef;
+  }
+
+  .instagram-chat {
+    min-height: 420px;
+  }
+
+  .instagram-message {
+    max-width: 90%;
+  }
+
+  .instagram-chat-header {
+    padding: 10px;
+  }
+
+  .instagram-messages {
+    padding: 13px;
+  }
+}

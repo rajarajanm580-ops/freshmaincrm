@@ -1,0 +1,197 @@
+
+/* =========================================
+   SOCIALFLOW GLOBAL RED / YELLOW / ROSE THEME
+   ========================================= */
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #30242a;
+  background: #fff9f7;
+  --sf-red: #c62828;
+  --sf-deep-red: #8f1d2c;
+  --sf-yellow: #f4c542;
+  --sf-rose: #e8a0b0;
+  --sf-light-rose: #fff1f3;
+  --sf-border: #f0dde0;
+  --sf-muted: #8b7379;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 360px;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.app-layout {
+  background: #fff9f7;
+}
+
+.app-content {
+  background: #fff9f7;
+}
+
+/* Main CRM buttons */
+.primary-button {
+  background: var(--sf-red);
+  color: #fff;
+  box-shadow: 0 3px 9px #c6282825;
+}
+
+.primary-button:hover {
+  background: var(--sf-deep-red);
+}
+
+.secondary-button {
+  background: var(--sf-light-rose);
+  color: var(--sf-deep-red);
+  border: 1px solid var(--sf-border);
+}
+
+.text-button {
+  color: var(--sf-red);
+}
+
+/* Cards and panels */
+.stat-card,
+.panel,
+.property-card {
+  border-color: var(--sf-border);
+  box-shadow: 0 3px 14px #8f1d2c08;
+}
+
+.stat-icon.blue,
+.stat-icon.purple {
+  background: #fff1f3;
+  color: var(--sf-red);
+}
+
+.stat-icon.green {
+  background: #fff7df;
+  color: #a87500;
+}
+
+.stat-icon.orange {
+  background: #ffe8ec;
+  color: var(--sf-deep-red);
+}
+
+/* Statuses and highlights */
+.new {
+  background: #fff4df;
+  color: #9a6a00;
+}
+
+.contacted,
+.site_visit {
+  background: #fff1f3;
+  color: var(--sf-deep-red);
+}
+
+.qualified,
+.booked {
+  background: #fff7df;
+  color: #8b6500;
+}
+
+.negotiation {
+  background: #ffe8ec;
+  color: #a52b42;
+}
+
+.lost {
+  background: #ffe9e9;
+  color: #bd5555;
+}
+
+/* Progress indicators */
+.fill-0 {
+  background: var(--sf-red);
+}
+
+.fill-1 {
+  background: var(--sf-yellow);
+}
+
+.fill-2 {
+  background: var(--sf-rose);
+}
+
+/* Property cards */
+.property-type {
+  color: var(--sf-red);
+}
+
+.property-art.green {
+  background: linear-gradient(135deg, #d88b9c, #8f1d2c);
+}
+
+.property-art.blue {
+  background: linear-gradient(135deg, #f2c96c, #b78325);
+}
+
+.property-art.purple {
+  background: linear-gradient(135deg, #e8a0b0, #a9435b);
+}
+
+/* Inputs */
+.search-input:focus,
+.table-tools select:focus,
+.lead-modal input:focus,
+.lead-modal select:focus {
+  border-color: var(--sf-rose);
+  box-shadow: 0 0 0 3px #e8a0b020;
+}
+
+/* Appointment highlights */
+.date-icon {
+  background: #fff1f3;
+  color: var(--sf-red);
+}
+
+.appointment-status.pending {
+  background: #fff4df;
+  color: #9a6a00;
+}
+
+/* Global viewport sizing */
+@media (min-width: 801px) {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  .app-layout,
+  .app-main {
+    height: 100vh;
+    min-height: 0;
+  }
+
+  .app-content {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    overflow-y: auto;
+  }
+
+  .app-content {
+    overflow: visible;
+  }
+}
